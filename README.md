@@ -51,4 +51,4 @@ The script explores missing values, builds features, compares classifiers and tu
 ## Contributors
 
 Eren Güner · Halit Emre Seçgin · Mehmet Ersoy  
-COM2502 — Introduction to Data Science
+
