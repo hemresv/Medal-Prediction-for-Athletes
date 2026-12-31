@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+athlete_events.csv
+*.pkl
+/[0-9]*.png
+/A[0-9]*.png
+.DS_Store
+Thumbs.db
